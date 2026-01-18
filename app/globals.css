@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Beautiful Vibrant Colors */
+  --coral: #FF6B6B;
+  --mint: #4ECDC4;
+  --lavender: #C7B3E5;
+  --peach: #FFB88C;
+  --soft-pink: #FFD3E0;
+  --sage: #9DC88D;
+  --gold: #F4A460;
+  --sky: #87CEEB;
+  --rose: #FF9AA2;
+  --aqua: #40E0D0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.arabic-text {
+  font-family: 'Amiri', serif;
+  direction: rtl;
+}
+
+.elegant-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Beautiful gradient animations */
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+}
+
+@keyframes gentle-pulse {
+  0%, 100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+/* Prayer time glow - beautiful and vibrant */
+@keyframes prayer-glow {
+  0%, 100% {
+    box-shadow: 0 0 40px rgba(255, 107, 107, 0.4),
+                0 0 80px rgba(78, 205, 196, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 60px rgba(255, 107, 107, 0.6),
+                0 0 120px rgba(78, 205, 196, 0.5);
+  }
+}
+
+.prayer-active {
+  animation: prayer-glow 2s ease-in-out infinite;
+}
+
+/* Modern card styles */
+.modern-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.modern-card:hover {
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Hidden button that appears on hover */
+.hidden-control {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.hidden-control:hover,
+*:hover > .hidden-control {
+  opacity: 1;
+}
+
+/* Beautiful scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--coral), var(--mint));
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--peach), var(--lavender));
+}
